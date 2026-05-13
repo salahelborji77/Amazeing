@@ -1,0 +1,20 @@
+[project]
+name = "mazegen"
+version = "0.1.0"
+description = "project to generate maze"
+authors = [
+    {name = "salah elborji"},
+    {name = "elhaj lachgar"}
+]
+requires-python = ">=3.10"
+packages = [
+    {include = "mazegen"}
+]
+dependencies = [
+
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
